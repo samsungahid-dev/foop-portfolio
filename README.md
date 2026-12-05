@@ -58,35 +58,35 @@ The Methods and Arrays activity was also the program that almost made me give up
   
 - **What was hard, and what helped:** The Samal Day Trip Budget activity was particularly challenging because it required me to incorporate different formulas and apply a Boolean method. Managing these concepts all at once felt overwhelming, but reviewing the lessons and understanding how each component worked helped me approach the activity more effectively.
   
-- **My best program here:** [Samal Day Trip Budget (Hard)](01-Java-Basics)
+- **My best program here:** [Samal Day Trip Budget (Hard)](https://github.com/samsungahid-dev/foop-portfolio/tree/main/01%20-%20Java%20-%20Basics/Samal%20Day%20Trip%20Budget%20(Hard))
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to work with different control structures, particularly conditional statements such as if-else and nested if statements. I also gained a better understanding of how these conditions enable programs to make decisions and execute instructions in specific situations.
   
 - **What was hard, and what helped:** The E-Wallet Program was one of the activities I found challenging. It required me to organize multiple conditions and understand how they would affect the program's execution. What helped me was revisiting my lessons and using the provided learning resources as guides.
   
-- **My best program here:** [E-Wallet Program](02-Control-Structures)
+- **My best program here:** [E-Wallet Program](https://github.com/samsungahid-dev/foop-portfolio/tree/main/02%20-%20Control%20-%20Structures/Looping%20Statements/E-Wallet%20Program)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how methods and arrays can be utilized to make programs more organized and efficient. I also gained a better understanding of how methods help break down complex tasks into smaller, manageable parts, while arrays allow multiple related values to be stored and accessed efficiently.
   
 - **What was hard, and what helped:** The Grade Classification activity was challenging because it required extensive troubleshooting and a deeper understanding of how methods and arrays work together. I spent considerable time identifying and correcting errors, but exploring different learning materials and revisiting the concepts helped me work through the difficulties.
   
-- **My best program here:** [Grade Classification](03-Methods-and-Arrays)
+- **My best program here:** [Grade Classification](https://github.com/samsungahid-dev/foop-portfolio/tree/main/03%20-%20Methods%20-%20and%20-%20Arrays/Grade%20Classificiation)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned how classes and objects make programming more organized and reusable. Through this topic, I understood how creating separate classes and files allows us to manage different components of a program more efficiently while reducing the need to repeatedly write the same code.
   
 - **What was hard, and what helped:** Although we only had one activity for this topic, the School Coop Item program challenged me because it required me to manage and coordinate multiple files. Understanding how these files were connected and ensuring that they worked together required patience and careful attention to detail. Reviewing the structure of each class helped me understand how everything fit together.
   
-- **My best program here:** [School Coop Item](04-Classes-and-Objects)
+- **My best program here:** [School Coop Item](https://github.com/samsungahid-dev/foop-portfolio/tree/main/04%20-%20Classes%20-%20and%20-%20Objects/School%20Coop%20Item)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned how inheritance allows us to establish a parent class and extend its properties and methods to different child classes. This makes programming more efficient by promoting code reuse, minimizing repetition, and allowing related classes to share common functionality while maintaining their unique characteristics.
   
 - **What was hard, and what helped:** The School Coop Item (Inheritance) activity was challenging because it required a deeper understanding of how parent and child classes interact. I also had to exercise patience in organizing and compiling multiple files while ensuring that inheritance was properly implemented.
   
-- **My best program here:** [School Coop Item(Inheritance)](05-Inheritance)
+- **My best program here:** [School Coop Item(Inheritance)](https://github.com/samsungahid-dev/foop-portfolio/tree/main/05%20-%20Inheritance/School%20Coop%20Item%20(Inheritance))
 
 ---
 
