@@ -29,11 +29,11 @@ Hi! I'm **Sophia**, a wandering coding geek who finds joy in every output she br
 
 | Folder | Hurtado tile | What's inside |
 |---|---|---|
-| [01-Java-Basics](01-Java-Basics) | Topic 1 | Variables, operators, print format, user input, WW1 and ST1 programs |
-| [02-Control-Structures](02-Control-Structures) | Topic 2 | If-else, switch, loops, nested loops, WW2 and PT1 |
-| [03-Methods-and-Arrays](03-Methods-and-Arrays) | Topic 3 | Methods and one-dimensional arrays |
-| [04-Classes-and-Objects](04-Classes-and-Objects) | Topic 4 | Classes, objects, constructors, encapsulation |
-| [05-Inheritance](05-Inheritance) | Topic 5 | Extends, super, overriding |
+| [01-Java-Basics](https://github.com/samsungahid-dev/foop-portfolio/tree/main/01%20-%20Java%20-%20Basics) | Topic 1 | Variables, operators, print format, user input, WW1 and ST1 programs |
+| [02-Control-Structures](https://github.com/samsungahid-dev/foop-portfolio/tree/main/02%20-%20Control%20-%20Structures) | Topic 2 | If-else, switch, loops, nested loops, WW2 and PT1 |
+| [03-Methods-and-Arrays](https://github.com/samsungahid-dev/foop-portfolio/tree/main/03%20-%20Methods%20-%20and%20-%20Arrays) | Topic 3 | Methods and one-dimensional arrays |
+| [04-Classes-and-Objects](https://github.com/samsungahid-dev/foop-portfolio/tree/main/04%20-%20Classes%20-%20and%20-%20Objects/School%20Coop%20Item) | Topic 4 | Classes, objects, constructors, encapsulation |
+| [05-Inheritance](https://github.com/samsungahid-dev/foop-portfolio/tree/main/05%20-%20Inheritance/School%20Coop%20Item%20(Inheritance)) | Topic 5 | Extends, super, overriding |
 
 ---
 
